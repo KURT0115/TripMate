@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hides the Material 3 pill indicator so only the cyan underline shows -->
+    <style name="TripMateNav" parent="">
+        <item name="colorSecondaryContainer">@android:color/transparent</item>
+    </style>
+</resources>

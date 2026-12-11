@@ -1,0 +1,35 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:fitsSystemWindows="true"
+    android:background="@drawable/bg_gradient">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_vertical"
+        android:padding="28dp">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp"
+            android:src="@drawable/app_logo" android:contentDescription="@string/app_name" />
+        <TextView android:id="@+id/title" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginVertical="16dp"
+            android:textSize="28sp" android:textStyle="bold" android:textColor="@color/white"/>
+        <EditText android:id="@+id/fullName" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp" android:singleLine="true"
+            android:maxLength="90" android:hint="Your name" android:visibility="gone"
+            android:autofillHints="personName" android:inputType="textPersonName|textCapWords"
+            android:textColor="@color/white" android:textColorHint="@color/white_70" android:backgroundTint="@color/white"/>
+        <EditText android:id="@+id/email" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp" android:singleLine="true"
+            android:hint="Email address" android:autofillHints="emailAddress" android:inputType="textEmailAddress"
+            android:textColor="@color/white" android:textColorHint="@color/white_70" android:backgroundTint="@color/white"/>
+        <EditText android:id="@+id/password" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp" android:singleLine="true"
+            android:hint="Password" android:autofillHints="password" android:inputType="textPassword"
+            android:saveEnabled="false" android:textColor="@color/white" android:textColorHint="@color/white_70"
+            android:backgroundTint="@color/white"/>
+        <TextView android:id="@+id/status" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="@color/white" android:accessibilityLiveRegion="polite"/>
+        <Button android:id="@+id/submit" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:textColor="@color/navy" android:backgroundTint="@color/white"/>
+        <Button android:id="@+id/switchMode" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white"/>
+    </LinearLayout>
+</ScrollView>
